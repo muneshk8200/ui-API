@@ -1,0 +1,20 @@
+.footerAddress{
+  height:25px !important;
+}
+.fotericon{
+    background-color: white;
+    border-radius: 100px;
+    height: 40px;
+    width: 40px;
+    padding: 5px;
+    margin: 10px;
+}
+.fotericon:hover{
+    color: rgb(241, 223, 100);
+}
+.footerAddress{
+
+}
+.footerAddress:hover{
+    color: rgb(241, 223, 100);
+}
